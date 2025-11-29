@@ -99,7 +99,7 @@ All GraphQL operations are available at `/graphql`:
 - `updateOnePokemon(id: Int!, updatePokemonInput: UpdatePokemonInput!)`: Updates an existing Pokemon
 - `deleteOnePokemon(id: Int!)`: Deletes a Pokemon
 
-#### Features Implemented
+#### Implemented Features
 
 1. **Complete CRUD Operations**: All required operations (create, read, update, delete) are implemented
 2. **Dual API Support**: Both REST and GraphQL endpoints available
@@ -107,8 +107,9 @@ All GraphQL operations are available at `/graphql`:
 4. **Error Handling**: Proper error handling with NotFoundException for non-existent resources
 5. **Filtering & Pagination**: Advanced filtering by type and name, with pagination support
 6. **Sorting**: Ability to sort results by name in ascending or descending order
-7. **Caching**: Cache interceptor applied to improve performance
-8. **Type Safety**: Full TypeScript support with proper types and interfaces
+7. **Caching**: Cache interceptor applied to improve performance (REST API only)
+8. **Rate Limiting (Throttling)**: Custom throttler guard implemented to work with both REST and GraphQL APIs
+9. **Type Safety**: Full TypeScript support with proper types and interfaces
 
 #### Code Structure
 
