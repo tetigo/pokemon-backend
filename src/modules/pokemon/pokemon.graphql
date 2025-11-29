@@ -1,0 +1,36 @@
+type Pokemon {
+  id: Int!
+  name: String!
+  type: String!
+  created_at: String!
+}
+
+input CreatePokemonInput {
+  name: String!
+  type: String!
+}
+
+input UpdatePokemonInput {
+  name: String
+  type: String
+}
+
+input FilterPokemonInput {
+  type: String
+  name: String
+  page: Int
+  limit: Int
+  sort: String
+}
+
+type Query {
+  findManyPokemon(filters: FilterPokemonInput): [Pokemon!]!
+  findOnePokemon(id: Int!): Pokemon!
+}
+
+type Mutation {
+  createOnePokemon(createPokemonInput: CreatePokemonInput!): Pokemon!
+  updateOnePokemon(id: Int!, updatePokemonInput: UpdatePokemonInput!): Pokemon!
+  deleteOnePokemon(id: Int!): Pokemon!
+}
+
